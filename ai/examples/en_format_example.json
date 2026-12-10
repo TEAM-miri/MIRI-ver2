@@ -1,0 +1,24 @@
+{
+  "artifact_kind": "handwritten_format_example_NOT_actual_Claude_response",
+  "source_language": "en",
+  "meaning_language": "ko",
+  "example_response": {
+    "extracted_text": "She deposited money at the bank.",
+    "vocabulary": [
+      {
+        "lemma": "bank",
+        "surface_form": "bank",
+        "reading": null,
+        "context_meaning": "은행",
+        "example_sentence": "She deposited money at the bank.",
+        "source_context": "She deposited money at the bank."
+      }
+    ],
+    "metadata": {
+      "source_language": "en",
+      "meaning_language": "ko",
+      "level": "beginner",
+      "prompt_version": "miri-vocab-1.1.1"
+    }
+  }
+}

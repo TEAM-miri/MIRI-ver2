@@ -1,0 +1,24 @@
+{
+  "artifact_kind": "handwritten_format_example_NOT_actual_Claude_response",
+  "source_language": "ko",
+  "meaning_language": "ko",
+  "example_response": {
+    "extracted_text": "그는 어려운 문제를 해결했다.",
+    "vocabulary": [
+      {
+        "lemma": "해결하다",
+        "surface_form": "해결했다",
+        "reading": null,
+        "context_meaning": "문제나 어려움을 풀어내다",
+        "example_sentence": "그는 어려운 문제를 해결했다.",
+        "source_context": "그는 어려운 문제를 해결했다."
+      }
+    ],
+    "metadata": {
+      "source_language": "ko",
+      "meaning_language": "ko",
+      "level": "beginner",
+      "prompt_version": "miri-vocab-1.1.1"
+    }
+  }
+}

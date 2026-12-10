@@ -1,0 +1,75 @@
+{
+  "extracted_text": "第一章僕は三十七歲で、そのときボーイングァー7のシートに座っていた。その巨大な飛行機はぶ厚い雨雲をくぐり抜けて降下し、ハンプルク空港に着陸しようとしているところだった。十一月の冷ややかな雨が大地を暗く染め、雨合羽を着た整備工たちや、のっぺりとした空港ビルの上に立った講や、BMWの広告板やそんな何もかもをフランドル派の陰うつな絵の背景のように見せていた。やれやれ、またドイツか、と僕は思った。\n\n飛行機が着地を完了すると禁煙のサインが消え、天井のスピーカーから小さな音でBGMが流れはじめた。それはどこかのオーケストラが甘く演奏するビートルズの「ノルウェイの森』だ。た。そしてそのメロディーはいつものように僕を混乱させた。いや、いつあとは比べものにならないくらい激しく僕を混乱させ揺り動かした。僕は頭がはりさけてしまわないように身をかがめて両手で顔を覆い、そのままじっとしていた 。。",
+  "vocabulary": [
+    {
+      "lemma": "巨大",
+      "surface_form": "巨大",
+      "reading": "きょだい",
+      "context_meaning": "거대함, 매우 큼",
+      "example_sentence": "その巨大な飛行機はぶ厚い雨雲をくぐり抜けて降下し、ハンプルク空港に着陸しようとしているところだった。",
+      "source_context": "その巨大な飛行機はぶ厚い雨雲をくぐり抜けて降下し、ハンプルク空港に着陸しようとしているところだった。"
+    },
+    {
+      "lemma": "着陸",
+      "surface_form": "着陸",
+      "reading": "ちゃくりく",
+      "context_meaning": "착륙",
+      "example_sentence": "その巨大な飛行機はぶ厚い雨雲をくぐり抜けて降下し、ハンプルク空港に着陸しようとしているところだった。",
+      "source_context": "その巨大な飛行機はぶ厚い雨雲をくぐり抜けて降下し、ハンプルク空港に着陸しようとしているところだった。"
+    },
+    {
+      "lemma": "完了",
+      "surface_form": "完了",
+      "reading": "かんりょう",
+      "context_meaning": "완료, 끝마침",
+      "example_sentence": "飛行機が着地を完了すると禁煙のサインが消え、天井のスピーカーから小さな音でBGMが流れはじめた。",
+      "source_context": "飛行機が着地を完了すると禁煙のサインが消え、天井のスピーカーから小さな音でBGMが流れはじめた。"
+    },
+    {
+      "lemma": "天井",
+      "surface_form": "天井",
+      "reading": "てんじょう",
+      "context_meaning": "천장",
+      "example_sentence": "飛行機が着地を完了すると禁煙のサインが消え、天井のスピーカーから小さな音でBGMが流れはじめた。",
+      "source_context": "飛行機が着地を完了すると禁煙のサインが消え、天井のスピーカーから小さな音でBGMが流れはじめた。"
+    },
+    {
+      "lemma": "混乱",
+      "surface_form": "混乱",
+      "reading": "こんらん",
+      "context_meaning": "혼란",
+      "example_sentence": "そしてそのメロディーはいつものように僕を混乱させた。",
+      "source_context": "そしてそのメロディーはいつものように僕を混乱させた。"
+    }
+  ],
+  "metadata": {
+    "schema_version": "miri-vocabulary-1.1",
+    "prompt_version": "miri-vocab-1.1.0",
+    "prompt_sha256": "5fb5f486dfe5b554959a7eb615f1988e62a2f437bd3b4418d27e564225dcb951",
+    "requested_model": "claude-sonnet-5-5",
+    "source_language": "ja",
+    "meaning_language": "ko",
+    "level": "N3",
+    "requested_word_count": 5,
+    "status": "ok",
+    "api_called": true,
+    "model": "claude-sonnet-5-5",
+    "llm_ms": 11503,
+    "usage": {
+      "input_tokens": 1596,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1322,
+      "output_tokens_details": {
+        "thinking_tokens": 563
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_kind": "handwritten_format_example_NOT_actual_Claude_response",
+  "source_language": "ja",
+  "meaning_language": "ko",
+  "example_response": {
+    "extracted_text": "昨日、公園を歩きました。",
+    "vocabulary": [
+      {
+        "lemma": "歩く",
+        "surface_form": "歩きました",
+        "reading": "あるく",
+        "context_meaning": "걷다",
+        "example_sentence": "昨日、公園を歩きました。",
+        "source_context": "昨日、公園を歩きました。"
+      }
+    ],
+    "metadata": {
+      "source_language": "ja",
+      "meaning_language": "ko",
+      "level": "beginner",
+      "prompt_version": "miri-vocab-1.1.1"
+    }
+  }
+}
